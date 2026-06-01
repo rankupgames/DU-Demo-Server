@@ -1,0 +1,16 @@
+{
+  "folders": [
+    {
+      "path": "."
+    },
+    {
+      "name": "Vault - Ducks Unlimited - Client",
+      "path": "../VAULT-BREACH/VAULT BREACH/WorkspaceVault/Business/Projects/Ducks Unlimited - Client"
+    },
+    {
+      "name": "Agents - DucksUnlimited",
+      "path": "../VAULT-BREACH/VAULT BREACH/AgentsVault/DucksUnlimited"
+    }
+  ],
+  "settings": {}
+}

@@ -1,0 +1,4 @@
+{
+    "serverDisplayName": "Demo Display Server",
+    "urlLink": ["http://localhost", "https://cms-demo.example.com"]
+}

@@ -1,0 +1,78 @@
+# Git
+.git/
+.gitignore
+.gitattributes
+.github/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.*~
+
+# Dependencies
+node_modules/
+packages/
+*.nupkg
+
+# Environment files
+.env
+.env.*
+
+# Docker
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Certificates and keys
+*.pfx
+*.key
+*.crt
+*.pem
+*.p12
+
+# Logs
+logs/
+*.log
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Keep these files
+!ProjectDUMainConsole.csproj
+!DU-Demo-Server.sln

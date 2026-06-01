@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <MainProjectFile>$(MSBuildThisFileDirectory)ProjectDUMainConsole.csproj</MainProjectFile>
+  </PropertyGroup>
+</Project> 
