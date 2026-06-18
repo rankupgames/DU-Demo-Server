@@ -2,6 +2,8 @@
 
 Backend service for the Ducks Unlimited kiosk and remote display demo system. The server coordinates operator CMS clients, display nodes, templates, content metadata, media storage, and real-time updates through SignalR.
 
+Portfolio home and related work: [migueldevs.com](https://migueldevs.com).
+
 ## Portfolio Context
 
 This repository is a public-facing portfolio/source snapshot rather than a hardened production deployment. Local build output, IDE settings, runtime data, and generated artifacts are ignored so the repository presents the architecture clearly. The checked-in `config.json` is demo configuration.
