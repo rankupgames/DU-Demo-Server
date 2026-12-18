@@ -72,6 +72,9 @@ namespace Project_DU_Main_Console
             {
                 endpoints.MapHub<ServerHub>("/serverhub");
 
+                endpoints.MapMethods("/.well-known/security.txt", new[] { HttpMethods.Get, HttpMethods.Head }, () =>
+                    Results.Text("Contact: mailto:security@rankupgames.com\nExpires: 2027-12-01T00:00:00Z\n"));
+
                 // JSON endpoint for API consumers
                 endpoints.MapHealthChecks("/health", new HealthCheckOptions
                 {
